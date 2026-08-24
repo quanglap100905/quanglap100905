@@ -1,12 +1,14 @@
-- 👋 Hi, I’m @quanglap100905
-- 👀 I’m interested in the Principle behind Creativity, Connection between anything
-- 🌱 I’m currently learning Data Science
-- 💞️ I’m looking to collaborate on DA, DE projects
-- 📫 How to reach me ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+# Nguyen Quang Lap 👋
 
-<!---
-quanglap100905/quanglap100905 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+🎓 Data Science student interested in **mathematical modeling, machine learning, and quantitative research**.
+
+### Interests
+- 🧠 Principles behind creativity and connections across disciplines
+- 📊 Probability & Statistics
+- 🤖 Machine Learning & Multimodal Information Retrieval
+- 📈 Quantitative Finance & Algorithmic Trading
+
+### Collaboration
+🤝 Open to collaborating on **Quant, Data Science, and ML research projects**.
+
+📫 Feel free to reach out for research discussions, technical projects, or interesting ideas.
