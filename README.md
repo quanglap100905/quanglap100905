@@ -1,15 +1,14 @@
 # Nguyen Quang Lap
 
-Data Science student focused on **Applied AI, Large Language Models (LLMs), and multimodal learning**, with interests in developing intelligent systems that combine foundation models, structured reasoning, and information retrieval.
+Data Science student passionate about Quantitative Finance, Applied AI, and intelligent trading systems. Particularly interested in applying machine learning, Large Language Models (LLMs), and AI Agents to financial markets, quantitative research, and systematic trading. Aspiring to bridge statistical modeling and modern AI techniques to develop data-driven financial strategies and intelligent decision-making systems.
 
 ### Research & Technical Interests
-- **LLMs & Foundation Models:** Model integration, LLM-powered applications, and evaluation
-- **Multimodal AI:** Vision-language models, multimodal representation learning, and cross-modal reasoning
-- **NLP & Information Retrieval:** Machine reading comprehension, contrastive learning, and semantic retrieval
+- **Quantitative Finance:** Statistical modeling, financial time-series analysis, alpha research, algorithmic trading, and risk modeling
+- **LLMs & AI Agents:** Agentic systems, tool use, reasoning, and LLM-powered workflows for financial research and decision support
+- **Machine Learning & Deep Learning:** Predictive modeling, representation learning, time-series forecasting, and model evaluation
 - **AI Systems Engineering:** Model benchmarking, performance evaluation, and computational efficiency
-- **Applied Research:** Translating machine learning methods into practical, measurable solutions
-
+- **Quantitative Methods:** Probability, statistics, optimization, and mathematical modeling
 ### Collaboration
-Interested in collaborating on **applied LLM research, multimodal AI systems, and machine learning engineering projects**.
+Interested in collaborating on **quantitative finance, AI-driven financial research, algorithmic trading, and LLM-powered financial applications**.
 
-Open to technical discussions and research collaborations at the intersection of foundation models, intelligent systems, and applied machine learning.
+Open to technical discussions and research collaborations at the intersection of quantitative methods, artificial intelligence, and financial markets.
